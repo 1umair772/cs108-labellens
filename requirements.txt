@@ -1,0 +1,12 @@
+streamlit
+opencv-python-headless
+numpy
+Pillow
+thefuzz
+python-Levenshtein
+scikit-image
+scipy
+pyyaml
+shapely
+python-bidi
+easyocr
