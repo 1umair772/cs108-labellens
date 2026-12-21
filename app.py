@@ -1,4 +1,3 @@
-ICT project Code:
 import sqlite3
 import streamlit as st
 from PIL import Image
